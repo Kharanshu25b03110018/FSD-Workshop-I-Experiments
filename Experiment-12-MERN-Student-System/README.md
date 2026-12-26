@@ -32,3 +32,11 @@ To develop a Student Management System using MongoDB, Express.js, React.js and N
 
 ## Result
 Successfully developed and tested a MERN-based Student Management System with CRUD functionality and Docker containerization.
+
+## Cloud Deployment
+- Database hosted on MongoDB Atlas.
+- Backend deployed on Render as a Web Service.
+- Frontend deployed on Render as a Static Site.
+- Configured VITE_API_URL for frontend-backend communication.
+- Verified live Add, Read, Update and Delete operations.
+- Verified data persistence after refreshing the deployed application.
